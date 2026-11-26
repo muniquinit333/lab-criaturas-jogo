@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoMundo - Laboratório de Criaturas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌱 EcoMundo</h1>
+    <p>Laboratório de Criaturas — Observe a vida evoluir!</p>
+  </header>
+
+  <main>
+    <section class="painel">
+      <div class="indicadores">
+        <div class="indicador">
+          <span>🐛 População</span>
+          <strong id="populacao">0</strong>
+        </div>
+        <div class="indicador">
+          <span>🍎 Alimentos</span>
+          <strong id="alimentos">0</strong>
+        </div>
+        <div class="indicador">
+          <span>👶 Nascimentos</span>
+          <strong id="nascimentos">0</strong>
+        </div>
+        <div class="indicador">
+          <span>💀 Mortes</span>
+          <strong id="mortes">0</strong>
+        </div>
+        <div class="indicador">
+          <span>🧬 Geração</span>
+          <strong id="geracao">1</strong>
+        </div>
+      </div>
+
+<section class="historico">
+  <h2>👨‍👩‍👧‍👦 Árvore das famílias</h2>
+  <div id="painelFamilias">
+    As famílias aparecerão aqui.
+  </div>
+  <h2>🌦️ Clima atual</h2>
+  <div id="painelClima">☀️ Sol</div>
+</section>
+
+      
+<h2>🌳 Seu ecossistema mágico</h2>
+
+<div class="botoes ferramentas">
+  <button id="modoObservar">👀 Observar</button>
+  <button id="modoComida">🍎 Plantar comida</button>
+  <button id="modoObstaculo">🌳 Colocar árvore</button>
+</div>
+
+<p id="modoAtual">Modo atual: Observar</p>
+
+<canvas id="mundo" width="800" height="450"></canvas>
+
+
+      <div class="botoes">
+        <button id="iniciar">▶ Iniciar</button>
+        <button id="pausar">⏸ Pausar</button>
+        <button id="reiniciar">🔄 Reiniciar</button>
+      </div>
+    </section>
+
+    <aside class="controles">
+      <h2>⚙️ Configurações</h2>
+
+      <label>
+        População inicial:
+        <strong id="valorPop">15</strong>
+      </label>
+      <input type="range" id="popInicial" min="2" max="50" value="15">
+
+      <label>
+        Quantidade de alimentos:
+        <strong id="valorFood">40</strong>
+      </label>
+      <input type="range" id="foodInicial" min="5" max="100" value="40">
+
+      <label>
+        Obstáculos:
+        <strong id="valorObs">5</strong>
+      </label>
+      <input type="range" id="obsInicial" min="0" max="20" value="5">
+
+      <button id="aplicar">Aplicar configurações</button>
+
+      <div class="legenda">
+        <h3>🔎 Como funciona?</h3>
+        <p>🐛 Criaturas procuram comida.</p>
+        <p>🍎 Alimentos recuperam energia.</p>
+        <p>🌳 Árvores são obstáculos.</p>
+        <p>🧬 Criaturas com energia suficiente se reproduzem.</p>
+        <p>💀 Sem energia, elas morrem.</p>
+      </div>
+    </aside>
+  </main>
+
+  <section class="historico">
+    <h2>📊 Evolução da população</h2>
+    <canvas id="grafico" width="800" height="180"></canvas>
+    <p id="status">Simulação pronta! Clique em Iniciar.</p>
+  </section>
+
+  <footer>EcoMundo © 2026 — Laboratório de Criaturas</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
